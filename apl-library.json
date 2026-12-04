@@ -1,0 +1,20 @@
+{
+  "name": "hdijupyterutils",
+  "package": "hdijupyterutils",
+  "version": "1.0.0",
+  "title": "مكتبة hdijupyterutils — مكتبة hdijupyterutils للغة APL للغة APL",
+  "description": "مكتبة hdijupyterutils للغة APL. كلمات عربية للغة APL تلف حزمة hdijupyterutils.",
+  "entry": "hdijupyterutils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hdijupyterutils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hdijupyterutils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hdijupyterutils"
+}
